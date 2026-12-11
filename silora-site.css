@@ -525,3 +525,10 @@ body.sl-on.product-single section.s-block[class*=bundle]:not(:has(img)){display:
 .sl-sc td{width:17%}
 .sl-sc__note{margin:16px 0 0;font-size:12.5px;color:var(--sl-ink2)}
 @media (max-width:640px){.sl-sc{place-items:end center;padding:0}.sl-sc__box{width:100%;max-height:88vh;padding:22px 18px 20px;transform:translateY(100%)}.sl-sc.is-open .sl-sc__box{transform:none}}
+
+.sl-cert{padding:96px var(--sl-pad)}
+.sl-cert p{margin:22px auto 0}
+.sl-cert__badge{display:inline-flex;align-items:center;gap:10px;font-size:clamp(17px,1.5vw,21px);color:var(--sl-ink)}
+.sl-cert__badge svg,.sl-fabric__cert svg{width:22px;height:22px;stroke:var(--sl-deep);stroke-width:1.4;fill:none;flex:none}
+.sl-fabric__cert{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-size:14px;color:var(--sl-ink);white-space:nowrap}
+.sl-fabric__cert svg{width:18px;height:18px}

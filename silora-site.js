@@ -12,7 +12,6 @@
     privacy: 'privacy/page-1031992856'
   };
   var IG = 'https://www.instagram.com/silora_sa/';
-  var PDF = CDN + 'img/oeko-tex-certificate.pdf';
   var COLORS = [
     { k: 'blue me away', ar: 'سماوي', c: '#BFDCEF', side: 'يسار الصورة' },
     { k: 'pink about it', ar: 'وردي فاتح', c: '#F6D5D8', side: 'يمين الصورة' },
@@ -56,6 +55,7 @@
     pause: '<svg viewBox="0 0 24 24"><path d="M9.5 6v12M14.5 6v12"/></svg>',
     play: '<svg viewBox="0 0 24 24"><path d="M8 6l10 6-10 6z"/></svg>',
     gift: '<svg viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8S10.8 3.5 8.2 4.2C6.4 4.7 7 8 12 8zm0 0s1.2-4.5 3.8-3.8C17.6 4.7 17 8 12 8z"/></svg>',
+    check: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.4 12.2 2.4 2.4 4.8-5.2"/></svg>',
     doc: '<svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V20.5H7z"/><path d="M14 3.5v4h4M9.5 12h6M9.5 15.5h6"/></svg>'
   };
 
@@ -178,23 +178,6 @@
       '<div class="sl-drawer__body">' + body + '</div></div></div>');
   }
 
-  function certBody() {
-    return '<div class="sl-cert-d">' +
-      '<h3><span class="sl-latin">OEKO-TEX® STANDARD 100</span> — شهادة القماش</h3>' +
-      '<p>تؤكد هذه الشهادة أن القماش المحبوك الذي ينتجه موردنا، شركة Shantou Mingda Textile، تم اختباره للتأكد من خلوّه من المواد الضارة وفق معايير OEKO-TEX® STANDARD 100. رقم الشهادة HK015 266400، وهي سارية حتى 31 يوليو 2027. تشمل الشهادة القماش فقط، وليس القطعة النهائية.</p>' +
-      '<table class="sl-table"><tbody>' +
-      '<tr><th>رقم الشهادة</th><td><span class="sl-ltr">HK015 266400</span></td></tr>' +
-      '<tr><th>حامل الشهادة</th><td><span class="sl-ltr">Shantou Mingda Textile Co., Ltd.</span> — الصين (مورد القماش)</td></tr>' +
-      '<tr><th>جهة الإصدار</th><td><span class="sl-ltr">TESTEX AG</span>، المعهد السويسري لاختبار المنسوجات، نيابةً عن <span class="sl-ltr">OEKO-TEX® Service GmbH</span></td></tr>' +
-      '<tr><th>صالحة حتى</th><td>31 يوليو 2027</td></tr>' +
-      '<tr><th>فئة المنتج</th><td>I — الفئة الأكثر صرامة (منتجات الرضّع)</td></tr>' +
-      '<tr><th>النطاق</th><td>أقمشة محبوكة تشمل الفيسكوز/السباندكس، مبيّضة ومصبوغة ومجهّزة (ضمن خلطات أخرى مذكورة في الشهادة)</td></tr>' +
-      '</tbody></table>' +
-      '<div class="sl-cert-d__cover"><b>ما القطع التي تشملها الشهادة؟</b><span>القطع المصنوعة من هذا القماش المعتمد فقط هي التي يظهر في صفحتها رابط «عرض شهادة الخامة».</span></div>' +
-      '<div class="sl-cert-d__files"><img src="' + img('certificate.jpg') + '" alt="معاينة شهادة OEKO-TEX" data-sl-zoom loading="lazy">' +
-      '<div><a class="sl-btn" href="' + PDF + '" target="_blank" rel="noopener">فتح الملف</a><a class="sl-btn" href="' + PDF + '" download="Silora-OEKO-TEX-certificate.pdf">تحميل الملف</a></div></div>' +
-      '</div>';
-  }
 
   function chartTable(k) {
     var c = CHART[k];
@@ -290,10 +273,7 @@
       '<div class="sl-camp__copy"><span class="sl-eyebrow sl-reveal">تسوقي الإطلالة</span><h2 class="sl-reveal" data-d="1">اللحظات<br>بين الخطط.</h2>' +
       '<a class="sl-btn sl-btn--ghost sl-reveal" data-d="2" href="' + catUrl('robes') + '">تسوقي الإطلالة</a></div></div>' +
       '<div class="sl-camp__cards" data-sl-camp></div></section>' +
-      '<section class="sl-cert" id="sl-material"><span class="sl-mark sl-reveal">OEKO-TEX® STANDARD 100</span>' +
-      '<h2 class="sl-reveal">“نعومة تستطيعين الوثوق بها”</h2>' +
-      '<p class="sl-reveal" data-d="1">قماشنا حاصل على شهادة <span class="sl-latin">OEKO-TEX® STANDARD 100</span>، أي أنه تم اختباره للتأكد من خلوّه من المواد الضارة، لتكون القطعة التي تلامس بشرتك لطيفة كما تشعرين بها.</p>' +
-      '<button class="sl-btn sl-reveal" data-d="2" type="button" data-sl-open="cert">عرض الخامة</button></section>' +
+      '<section class="sl-cert" id="sl-material"><h2 class="sl-reveal">“نعومة تستطيعين الوثوق بها”</h2><p class="sl-reveal" data-d="1"><span class="sl-cert__badge">' + I.check + 'خامتنا حاصلة على شهادة جودة معتمدة</span></p></section>' +
       '<section class="sl-story" id="sl-story"><div class="sl-story__copy">' +
       '<div class="sl-story__logo sl-reveal"><img src="' + img('logo-framed.jpg') + '" alt="Silora" loading="lazy"></div>' +
       '<span class="sl-eyebrow sl-reveal">قصتنا</span>' +
@@ -320,7 +300,7 @@
       '<div class="sl-footer__tag">لحظات ناعمة… صُنعت لكِ.</div>' +
       '<a class="sl-footer__ig" href="' + IG + '" target="_blank" rel="noopener">إنستغرام <b>@silora_sa</b></a></div>' +
       '<div><h4>تسوقي</h4><ul><li><a href="' + catUrl('news') + '">وصل حديثاً</a></li><li><a href="' + catUrl('pajamas') + '">بيجامات</a></li><li><a href="' + catUrl('robes') + '">أرواب</a></li><li><a href="' + catUrl('gifts') + '">هدايا</a></li></ul></div>' +
-      '<div><h4>اكتشفي</h4><ul><li><a href="' + U('') + '#sl-story">قصتنا</a></li><li><a href="' + U(PAGES.fabric) + '">قماشنا</a></li><li><a href="#" data-sl-open="cert">شهادة الخامة (قماش <span class="sl-latin">OEKO-TEX®</span>)</a></li></ul></div>' +
+      '<div><h4>اكتشفي</h4><ul><li><a href="' + U('') + '#sl-story">قصتنا</a></li><li><a href="' + U(PAGES.fabric) + '">قماشنا</a></li></ul></div>' +
       '<div><h4>المساعدة</h4><ul><li><a href="#" data-sl-open="size">جدول المقاسات</a></li><li><a href="' + U(PAGES.shipping) + '">الشحن والتوصيل</a></li><li><a href="' + U(PAGES.returns) + '">الاستبدال والاسترجاع</a></li><li><a href="' + U(PAGES.contact) + '">تواصلي معنا</a></li></ul></div>' +
       '<div><h4>قانوني</h4><ul><li><a href="' + U(PAGES.privacy) + '">سياسة الخصوصية</a></li></ul></div>' +
       '</div><div class="sl-footer__bot"><span>© ' + new Date().getFullYear() + ' سيلورا، المملكة العربية السعودية</span><span class="sl-pay"><span>دفع آمن عبر سلة</span><salla-payments></salla-payments></span></div></footer>');
@@ -330,7 +310,7 @@
     return h('<div class="sl sl-pdp">' +
       '<div class="sl-gift" data-sl-giftbox hidden><div><h3>اهدِ من تحب</h3><p>أرسلي هذه القطعة كهدية تُسعد من تحبين، بخطوات بسيطة.</p></div><button type="button" class="sl-btn" data-sl-gift>' + I.gift + 'أرسلي كهدية</button></div>' +
       '<div class="sl-pdp__row"><button type="button" class="sl-link" data-sl-open="size">جدول المقاسات</button></div>' +
-      '<div class="sl-fabric"><div><small>الخامة</small><span>' + MATERIAL + '</span></div><button type="button" data-sl-open="cert">' + I.doc + 'عرض شهادة الخامة</button></div>' +
+      '<div class="sl-fabric"><div><small>الخامة</small><span>' + MATERIAL + '</span></div><em class="sl-fabric__cert">' + I.check + 'خامة معتمدة بشهادة جودة</em></div>' +
       '<div class="sl-ship">التوصيل لجميع مناطق المملكة خلال ٣–٧ أيام عمل، برسوم ٣٠ ر.س<br>الاستبدال أو الاسترجاع خلال ٧ أيام — غير مستخدمة، غير مغسولة، مع البطاقات.<br><a href="' + U(PAGES.returns) + '">سياسة الاستبدال والاسترجاع</a></div>' +
       '<div class="sl-acc is-open"><button type="button" aria-expanded="true">الخامة <i></i></button><div><div><p>الخامة: ' + MATERIAL + '</p></div></div></div>' +
       '<div class="sl-acc"><button type="button" aria-expanded="false">المقاس والقصّة <i></i></button><div><div><p>قصّة مريحة للحظات الاسترخاء. المقاسات المتوفرة S وM وL، راجعي <a href="#" data-sl-open="size" style="text-decoration:underline">جدول المقاسات</a> لاختيار مقاسكِ.</p></div></div></div>' +
@@ -775,7 +755,6 @@
     var oldF = document.querySelector('footer.store-footer');
     if (oldF && oldF.parentNode) oldF.parentNode.insertBefore(tail, oldF); else app.appendChild(tail);
     b.appendChild(menuDrawer());
-    b.appendChild(drawer('cert', 'شهادة الخامة', certBody()));
     wire();
     headerScroll(hd, isHome);
     cartCount();
