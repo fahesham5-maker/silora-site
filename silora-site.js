@@ -311,10 +311,10 @@
       '<div class="sl-gift" data-sl-giftbox hidden><div><h3>اهدِ من تحب</h3><p>أرسلي هذه القطعة كهدية تُسعد من تحبين، بخطوات بسيطة.</p></div><button type="button" class="sl-btn" data-sl-gift>' + I.gift + 'أرسلي كهدية</button></div>' +
       '<div class="sl-pdp__row"><button type="button" class="sl-link" data-sl-open="size">جدول المقاسات</button></div>' +
       '<div class="sl-fabric"><div><small>الخامة</small><span>' + MATERIAL + '</span></div><em class="sl-fabric__cert">' + I.check + 'خامة معتمدة بشهادة جودة</em></div>' +
-      '<div class="sl-ship">التوصيل لجميع مناطق المملكة خلال ٣–٧ أيام عمل، برسوم ٣٠ ر.س<br>الاستبدال أو الاسترجاع خلال ٧ أيام — غير مستخدمة، غير مغسولة، مع البطاقات.<br><a href="' + U(PAGES.returns) + '">سياسة الاستبدال والاسترجاع</a></div>' +
+      '<div class="sl-ship">نوصل لجميع مناطق المملكة ودول الخليج، وتُحسب تكلفة الشحن حسب موقعكِ عند إتمام الطلب.<br>الاستبدال أو الاسترجاع خلال ٧ أيام — غير مستخدمة، غير مغسولة، مع البطاقات.<br><a href="' + U(PAGES.returns) + '">سياسة الاستبدال والاسترجاع</a></div>' +
       '<div class="sl-acc is-open"><button type="button" aria-expanded="true">الخامة <i></i></button><div><div><p>الخامة: ' + MATERIAL + '</p></div></div></div>' +
       '<div class="sl-acc"><button type="button" aria-expanded="false">المقاس والقصّة <i></i></button><div><div><p>قصّة مريحة للحظات الاسترخاء. المقاسات المتوفرة S وM وL، راجعي <a href="#" data-sl-open="size" style="text-decoration:underline">جدول المقاسات</a> لاختيار مقاسكِ.</p></div></div></div>' +
-      '<div class="sl-acc"><button type="button" aria-expanded="false">التوصيل والاسترجاع <i></i></button><div><div><p>تجهيز الطلب خلال ١–٢ يوم، والتوصيل خلال ٣–٧ أيام عمل لجميع مناطق المملكة برسوم ٣٠ ر.س. الاستبدال أو الاسترجاع خلال ٧ أيام من الاستلام، والتواصل عبر إنستغرام <span class="sl-ltr">@silora_sa</span>.</p></div></div></div>' +
+      '<div class="sl-acc"><button type="button" aria-expanded="false">التوصيل والاسترجاع <i></i></button><div><div><p>تجهيز الطلب خلال ١–٢ يوم عمل، ونوصل لجميع مناطق المملكة ودول الخليج. تُحسب تكلفة الشحن حسب موقعكِ وتظهر لكِ قبل الدفع. الاستبدال أو الاسترجاع خلال ٧ أيام من الاستلام، والتواصل عبر إنستغرام <span class="sl-ltr">@silora_sa</span>.</p></div></div></div>' +
       '</div>');
   }
 
